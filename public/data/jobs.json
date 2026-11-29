@@ -78,7 +78,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307542",
@@ -87,17 +87,19 @@
     "orgType": "공공기관",
     "title": "한국도로공사 서울산지사 기간제근로자(상황관리원) 채용공고",
     "categories": [
-      "admin_biz"
+      "chem_env"
     ],
     "subDomainTags": [
+      "환경·에너지·안전",
+      "기타(상황관리원)",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "울산",
     "detailLocation": "울산",
-    "headcount": "공고문 참조",
-    "experienceLevel": "신입/경력",
-    "educationRequired": "공고문 참조",
+    "headcount": "1명",
+    "experienceLevel": "신입+경력",
+    "educationRequired": "학력무관",
     "applicationStart": "2026-11-27",
     "applicationEnd": "2026-12-04",
     "schedules": [
@@ -113,7 +115,7 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "공고문 기준",
+      "documentQuota": "서류 5배수",
       "isDocumentPassAll": false,
       "writtenQuota": "전형별 선발"
     },
@@ -124,12 +126,21 @@
         "maxChars": 800
       }
     ],
-    "summary": "한국도로공사 한국도로공사 서울산지사 기간제근로자(상황관리원) 채용공고",
+    "summary": "모집직종(1개 분야): 상황관리원\n표준직무(NCS): 환경·에너지·안전",
     "mainDuties": [
-      "세부 직무기술서 및 채용공고문 참조"
+      "상황관리원",
+      "표준직무(NCS): 환경·에너지·안전",
+      "근무분야: 기타(상황관리원)"
     ],
     "qualifications": [
-      "세부 지원자격은 채용공고문 및 직무기술서 참조"
+      "o 연령, 성별, 학력 제한 없음",
+      "o 우리공사 기간제근로자관리예규 제6조의1 제2항의 결격사유가 없는 자",
+      "o 해당 업무 수행에 자질을 갖춘 자",
+      "o 휴일 및 야간 근무 수행 가능한 자",
+      "o 서류전형 : 서류심사(자격증, 역량기술서) 결과 고득점자 순으로 최종선발인원의 5배수 이내 선발(동점자 전원선발)",
+      "o 면접전형 : 집단면접",
+      "o 최종발표 : 서류전형, 면접전형 합계 고득점자 순",
+      "- 동점자 처리 : ① 취업지원대상자 ② 면접전형 ③ 서류전형"
     ],
     "preferredCerts": [
       "전기기사",
@@ -141,7 +152,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307541",
@@ -216,7 +227,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307540",
@@ -290,7 +301,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307539",
@@ -370,7 +381,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307538",
@@ -448,7 +459,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307537",
@@ -526,7 +537,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307325",
@@ -606,7 +617,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307529",
@@ -690,7 +701,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307525",
@@ -768,7 +779,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307524",
@@ -842,7 +853,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307523",
@@ -920,7 +931,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307522",
@@ -932,16 +943,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "경비·청소",
-      "기타(제설 도로관리원)",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
-    "location": "울산, 경남",
-    "detailLocation": "울산, 경남",
-    "headcount": "21명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "location": "울산 외 1",
+    "detailLocation": "울산 외 1",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-27",
     "applicationEnd": "2026-12-04",
     "schedules": [
@@ -957,7 +966,7 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "서류 5배수",
+      "documentQuota": "공고문 기준",
       "isDocumentPassAll": false,
       "writtenQuota": "전형별 선발"
     },
@@ -968,29 +977,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(6개 분야): 제설 기간제근로자(도로관리원)_울산지사(4명) / 제설 기간제근로자(도로관리원)_창원지사(1명) / 제설 기간제근로자(도로관리원)_진주지사(2명) / 제설 기간제근로자(도로관리원)_산청지사(4명) / 제설 기간제근로자(도로관리원)_경주지사(1명) / 제설 기간제근로자(도로관리원)_합천지사(9명)\n표준직무(NCS): 경비·청소",
+    "summary": "한국도로공사 한국도로공사 부산경남본부 관내 지사(울산, 창원, 진주, 경주, 합천, 산청) 제설 기간제근로자(도로관리원) 추가 채용",
     "mainDuties": [
-      "제설 기간제근로자(도로관리원)_울산지사(4명)",
-      "제설 기간제근로자(도로관리원)_창원지사(1명)",
-      "제설 기간제근로자(도로관리원)_진주지사(2명)",
-      "제설 기간제근로자(도로관리원)_산청지사(4명)",
-      "제설 기간제근로자(도로관리원)_경주지사(1명)",
-      "제설 기간제근로자(도로관리원)_합천지사(9명)",
-      "표준직무(NCS): 경비·청소",
-      "근무분야: 기타(제설 도로관리원)"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "o 연령, 성별, 학력 제한 없음",
-      "o 우리공사 기간제근로자관리예규 제6조의1 제2항의 결격사유가 없는 자(공고문 참고)",
-      "* 타공공기관에서 부정한 방법으로 채용된 사실이 적발되어 채용이 취소된 자는 응시 불가",
-      "o 해당 업무 수행에 자질을 갖춘 자",
-      "o 채용일(공고문 참조)로부터 근무 가능자",
-      "o 서류전형 : 서류심사(자격증, 역량기술서) 결과 고득점자 순으로 최종선발인원의 5배수 이내(동점자 전원 선발)",
-      "※ 서류전형 세부기준 등 기타 자세한 사항은 첨부파일의 채용공고문 참조",
-      "o 체력검정 : 국민체육진흥공단 국민체력 100 인증기준 만 65세 이상 3등급 준용 모든 항목(심폐지구력, 근기능, 협응력) 통과 시 합격",
-      "o 면접전형 : 집단면접 * 체력전형 적합자",
-      "o 최종발표 : 서류전형, 면접전형 합계 고득점자 순",
-      "- 동점자 처리 : ① 취업지원대상자 ② 면접전형 ③ 서류전형"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -1002,7 +994,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307520",
@@ -1080,7 +1072,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307518",
@@ -1160,7 +1152,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307469",
@@ -1233,7 +1225,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307507",
@@ -1317,7 +1309,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307477",
@@ -1396,7 +1388,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307497",
@@ -1480,7 +1472,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307544",
@@ -1554,7 +1546,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307545",
@@ -1628,7 +1620,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307546",
@@ -1701,7 +1693,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307562",
@@ -1771,7 +1763,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307561",
@@ -1840,7 +1832,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307564",
@@ -1928,7 +1920,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307565",
@@ -2020,7 +2012,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307560",
@@ -2111,7 +2103,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307559",
@@ -2181,7 +2173,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307558",
@@ -2256,7 +2248,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307557",
@@ -2334,7 +2326,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307556",
@@ -2411,7 +2403,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307554",
@@ -2489,7 +2481,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307547",
@@ -2567,7 +2559,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307553",
@@ -2645,7 +2637,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307548",
@@ -2722,7 +2714,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307552",
@@ -2810,7 +2802,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307551",
@@ -2882,7 +2874,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307549",
@@ -2973,7 +2965,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307550",
@@ -3071,7 +3063,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307484",
@@ -3148,7 +3140,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307475",
@@ -3222,7 +3214,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307476",
@@ -3301,7 +3293,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307478",
@@ -3378,7 +3370,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307479",
@@ -3455,7 +3447,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307480",
@@ -3531,7 +3523,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307481",
@@ -3607,7 +3599,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307486",
@@ -3684,7 +3676,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307485",
@@ -3763,7 +3755,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307483",
@@ -3839,7 +3831,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307474",
@@ -3915,7 +3907,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307473",
@@ -4000,7 +3992,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307472",
@@ -4077,7 +4069,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307470",
@@ -4154,7 +4146,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307468",
@@ -4230,7 +4222,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307466",
@@ -4315,7 +4307,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307465",
@@ -4389,7 +4381,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307464",
@@ -4463,7 +4455,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307452",
@@ -4537,7 +4529,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307450",
@@ -4611,7 +4603,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307449",
@@ -4693,7 +4685,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307180",
@@ -4777,7 +4769,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307420",
@@ -4857,7 +4849,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307363",
@@ -4930,7 +4922,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307308",
@@ -5003,7 +4995,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307487",
@@ -5086,7 +5078,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307488",
@@ -5164,7 +5156,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307489",
@@ -5242,7 +5234,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307514",
@@ -5325,7 +5317,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307516",
@@ -5408,7 +5400,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307511",
@@ -5491,7 +5483,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307517",
@@ -5574,7 +5566,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307510",
@@ -5650,7 +5642,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307509",
@@ -5726,7 +5718,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307508",
@@ -5805,7 +5797,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307506",
@@ -5892,7 +5884,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307505",
@@ -5968,7 +5960,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307504",
@@ -6043,7 +6035,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307503",
@@ -6121,7 +6113,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307501",
@@ -6198,7 +6190,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307500",
@@ -6272,7 +6264,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307499",
@@ -6355,7 +6347,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307498",
@@ -6450,7 +6442,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307496",
@@ -6531,7 +6523,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307495",
@@ -6608,7 +6600,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307494",
@@ -6692,7 +6684,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307493",
@@ -6777,7 +6769,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307491",
@@ -6859,7 +6851,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307490",
@@ -6945,7 +6937,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307534",
@@ -7029,7 +7021,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307414",
@@ -7106,7 +7098,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307415",
@@ -7186,7 +7178,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307416",
@@ -7268,7 +7260,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307417",
@@ -7344,7 +7336,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307418",
@@ -7422,7 +7414,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307419",
@@ -7498,7 +7490,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307530",
@@ -7577,7 +7569,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307421",
@@ -7663,7 +7655,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307422",
@@ -7742,7 +7734,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307423",
@@ -7818,7 +7810,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307424",
@@ -7892,7 +7884,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307425",
@@ -7969,7 +7961,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307426",
@@ -8046,7 +8038,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307413",
@@ -8122,7 +8114,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307411",
@@ -8198,7 +8190,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307410",
@@ -8275,7 +8267,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307409",
@@ -8354,7 +8346,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307408",
@@ -8363,20 +8355,17 @@
     "orgType": "공공기관",
     "title": "[변산반도] 2027년 변산반도사무소 국립공원지킴이 1차 모집 공고",
     "categories": [
-      "admin_biz",
-      "chem_env"
+      "admin_biz"
     ],
     "subDomainTags": [
-      "환경·에너지·안전",
-      "계약직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "전북",
     "detailLocation": "전북",
-    "headcount": "12명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2026-12-09",
     "schedules": [
@@ -8392,7 +8381,7 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "서류 3배수",
+      "documentQuota": "공고문 기준",
       "isDocumentPassAll": false,
       "writtenQuota": "전형별 선발"
     },
@@ -8403,23 +8392,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 2027년 기간제(국립공원지킴이)\n표준직무(NCS): 환경·에너지·안전",
+    "summary": "국립공원공단 [변산반도] 2027년 변산반도사무소 국립공원지킴이 1차 모집 공고",
     "mainDuties": [
-      "2027년 기간제(국립공원지킴이)",
-      "표준직무(NCS): 환경·에너지·안전",
-      "근무분야: 계약직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "- 학력·전공, 나이 제한 없음(만18세이상)",
-      "- 공단 인사규정 제18조(결격사유)에 해당하지 않는 자",
-      "- 소득·자산 기준초과자는 참여 제한(세부사항 공고문 참조)",
-      "- 직접일자리사업 반복 및 중복 참여자는 참여 제한(세부사항 공고문 참조)",
-      "□ 서류전형",
-      "- 서류심사 기준에 의거 고득점자 순, 채용 예정인원의 3배수 선발",
-      "- 동점자 처리기준: 전원 합격 후 면접전형 진행",
-      "□ 면접전형 및 최종합격자 선발",
-      "- 면접평가기준: 직업기초역량(40%), 직무수행역량(60%), 가감점※ 과락기준 운영",
-      "- 최종합격자 선발: 서류(40%), 면접(60%), 합산 결과 최고득점자 순 선발"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -8431,7 +8409,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307407",
@@ -8504,7 +8482,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307405",
@@ -8573,7 +8551,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307536",
@@ -8646,7 +8624,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307332",
@@ -8658,16 +8636,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "보건·의료",
-      "의사직",
       "정규직"
     ],
     "employmentType": "정규직",
     "location": "전남광주",
     "detailLocation": "전남광주",
-    "headcount": "130명",
-    "experienceLevel": "신입",
-    "educationRequired": "대졸(4년)",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2027-02-02",
     "schedules": [
@@ -8694,24 +8670,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 2027년도 상반기 전공의(인턴) 모집\n표준직무(NCS): 보건·의료",
+    "summary": "전남대학교병원 2027년도 상반기 전공의(인턴) 모집",
     "mainDuties": [
-      "2027년도 상반기 전공의(인턴) 모집",
-      "표준직무(NCS): 보건·의료",
-      "근무분야: 의사직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "가. 의사면허 소지자 또는 2027년 2월 졸업예정자로서 의사 국가시험 합격자",
-      "나. 본 병원 인사규정 제21조(결격사유)의 각 호의 1에 해당되지 않는 자",
-      "다. 의무사관후보생으로 지원하려는 자 또는 선발된 자의 경우 병역법상의 연령제한까지 수련과정을 모두 마칠 수 있는 자",
-      "<군 입영 관련 사항은 병무청 현역입영과(042-481-2737) 및 국방부 보건정책과(02-748-6653)로 문의>",
-      "라. 아동·청소년의 성보호에 관한 법률 제56조(성범죄) 및 아동복지법 제29조의3(아동학대관련범죄)에 따른 취업제한 대상이 아닌 자",
-      "가. 원서접수 : 2027. 2. 1.(월) ~ 2. 2.(화) 17:00까지 (온라인 접수)",
-      "나. 면접시험 : 2027. 2. 3.(수) ~ 2. 4.(목)",
-      "다. 합격자 발표 : 2027. 2. 5.(금) 병원 홈페이지",
-      "라. 시험성적을 모두 합산하여 고득점순으로 선발하며, 동점인 경우 다음 순서에 따라 해당 점수가 높은 자를 선발합니다.",
-      "1) 국가고시 성적",
-      "2) 학교성적"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -8723,7 +8687,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307396",
@@ -8735,16 +8699,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "경영·회계·사무",
-      "사무직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "전남광주",
     "detailLocation": "전남광주",
-    "headcount": "1명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2026-12-01",
     "schedules": [
@@ -8771,21 +8733,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 사무보조\n표준직무(NCS): 경영·회계·사무",
+    "summary": "한전KPS(주) 한전KPS 원자력정비기술센터 단기노무원(사무보조)모집(영광근무)",
     "mainDuties": [
-      "사무보조",
-      "표준직무(NCS): 경영·회계·사무",
-      "근무분야: 사무직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ 당사 인사규정 제9조 채용결격사유에 해당되지 아니한 자",
-      "※ 당사 인사규정 제9조 채용결격사유는 모집공고문 참조",
-      "1. 채용개요",
-      "○ 채용인원: 사무보조 1명",
-      "○ 채용형태: 단기노무원(계약기간 만료 후 고용관계 소멸, 정규직 전환 혜택 없음)",
-      "2. 근무조건",
-      "○ 근무시간: 주5일, 1일 8시간 근무(단, 사업소 사정에 따라 변경가능)",
-      "○ 근무지: 한빛1발전소(전남광주통합특별시 영광군)"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -8797,7 +8750,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307333",
@@ -8876,7 +8829,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306910",
@@ -8955,7 +8908,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307531",
@@ -9033,7 +8986,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307377",
@@ -9113,7 +9066,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307376",
@@ -9190,7 +9143,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307371",
@@ -9275,7 +9228,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307427",
@@ -9351,7 +9304,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307429",
@@ -9429,7 +9382,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307430",
@@ -9507,7 +9460,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307467",
@@ -9591,7 +9544,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307512",
@@ -9663,7 +9616,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307513",
@@ -9736,7 +9689,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307463",
@@ -9748,16 +9701,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "보건·의료",
-      "의사직",
       "정규직"
     ],
     "employmentType": "정규직",
     "location": "서울",
     "detailLocation": "서울",
-    "headcount": "18명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2026-12-04",
     "schedules": [
@@ -9784,41 +9735,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(11개 분야): 내과 / 신경과 / 정신건강의학과 / 정형외과 / 신경외과 / 안과 / 이비인후과 / 비뇨의학과 / 재활의학과 / 마취통증의학과 / 가정의학과\n표준직무(NCS): 보건·의료",
+    "summary": "한국보훈복지의료공단 [중앙보훈병원] 2027년도 전공의(레지던트1년차) 채용공고",
     "mainDuties": [
-      "내과",
-      "신경과",
-      "정신건강의학과",
-      "정형외과",
-      "신경외과",
-      "안과",
-      "이비인후과",
-      "비뇨의학과",
-      "재활의학과",
-      "마취통증의학과",
-      "가정의학과",
-      "표준직무(NCS): 보건·의료",
-      "근무분야: 의사직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ 응시자격",
-      "1) 의사면허 소지자로서 旣인턴수료자 및 해당연도(27.8월 말일 까지)수료 예정자",
-      "2) 공단(본원) 인사규정 제18조에 의한 결격사유에 해당하지 않는 자",
-      "3) 의무사관후보생의 경우 33세 되는 해의 2월까지 수료 가능한자",
-      "4)『아동·청소년의 성 보호에 관한 법률』제 56 조(아동·청소년",
-      "?? 관련 기관 등에서의 취업제한 등)에 해당되지 않는 자?",
-      "○ 응시제한",
-      "1) 타 수련병원(기관) 중복지원 및 응시는 일체 불허",
-      "2) 원서교부 및 접수기간 중 수련중인 전공의 응시 불가",
-      "○ 모집분야",
-      "- 레지던트 1년차 18명",
-      "* 내과4명, 신경과1명, 정신건강의학과1명, 정형외과1명, 신경외과1명, 안과1명, 이비인후과1명, 비뇨의학과1명, 재활의학과2명, 마취통증의학과1명, 가정의학과4명",
-      "O 1차(서류전형)",
-      "- 접수기간 : 2026.12.2.(수) ~ 2026.12.4.(금) 17:00까지",
-      "- 접수장소 : 중앙보훈병원 교육수련부(방문접수)",
-      "- 서류심사방식 : 결격사유 없는 한 전원 합격",
-      "O 2차(필기전형)",
-      "- 시험일시 : 2026.12.13.(일)"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -9830,7 +9752,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307462",
@@ -9907,7 +9829,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307461",
@@ -9985,7 +9907,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307460",
@@ -10068,7 +9990,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307459",
@@ -10145,7 +10067,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307458",
@@ -10229,7 +10151,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307457",
@@ -10308,7 +10230,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307456",
@@ -10382,7 +10304,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307455",
@@ -10480,7 +10402,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307454",
@@ -10560,7 +10482,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307451",
@@ -10639,7 +10561,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307448",
@@ -10718,7 +10640,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307447",
@@ -10797,7 +10719,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307431",
@@ -10873,7 +10795,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307432",
@@ -10950,7 +10872,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307433",
@@ -11033,7 +10955,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307434",
@@ -11110,7 +11032,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307437",
@@ -11187,7 +11109,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307370",
@@ -11272,7 +11194,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307438",
@@ -11346,7 +11268,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307439",
@@ -11428,7 +11350,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307440",
@@ -11502,7 +11424,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307441",
@@ -11514,16 +11436,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "보건·의료",
-      "의사직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "경기",
     "detailLocation": "경기",
-    "headcount": "5명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2026-12-04",
     "schedules": [
@@ -11550,25 +11470,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(4개 분야): 외과 전공의(레지던트 1년차) 2명 / 신경외과 전공의(레지던트 1년차) 1명 / 비뇨의학과 전공의(레지던트 1년차) 1명 / 응급의학과 전공의(레지던트 1년차) 1명\n표준직무(NCS): 보건·의료",
+    "summary": "국민건강보험공단 일산병원 2027년도 상반기 의과 전공의(레지던트 1년차) 모집 공고",
     "mainDuties": [
-      "외과 전공의(레지던트 1년차) 2명",
-      "신경외과 전공의(레지던트 1년차) 1명",
-      "비뇨의학과 전공의(레지던트 1년차) 1명",
-      "응급의학과 전공의(레지던트 1년차) 1명",
-      "표준직무(NCS): 보건·의료",
-      "근무분야: 의사직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "- 「국가공무원법」 제33조의 결격사유가 없는 자",
-      "- 인턴 수료자 또는 수료 예정자",
-      "- 의무사관후보생 지원(예정)자는 만 33세가 되는 해의 8월까지 전공의 과정을 마칠 수 있는 자",
-      "절차: 지원서 접수 → 필기시험(보건복지부 수련환경평가위원회 사무국 공동필기시험)성적, 인턴성적, 선택평가(실기포함), 면접시험 → 합격자 발표",
-      "- 배점기준: 보건복지부 의료인력정책과-23681(2026.10.07.)“전공의 임용시험 지침 일부 개정 안내”",
-      "* 필기시험(보건복지부 수련환경평가위원회 사무국 공동필기시험) 40%",
-      "* 인턴성적 25%",
-      "* 면접시험 15%",
-      "* 선택평가(실기시험 포함) 20%"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -11580,7 +11487,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307442",
@@ -11654,7 +11561,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307446",
@@ -11666,16 +11573,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "보건·의료",
-      "의사직",
       "정규직"
     ],
     "employmentType": "정규직",
     "location": "전남광주",
     "detailLocation": "전남광주",
-    "headcount": "9명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2027-02-02",
     "schedules": [
@@ -11702,29 +11607,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 전공의(인턴) (9)\n표준직무(NCS): 보건·의료",
+    "summary": "한국보훈복지의료공단 [광주보훈병원] 2027년 상반기 전공의(인턴) 모집",
     "mainDuties": [
-      "전공의(인턴) (9)",
-      "표준직무(NCS): 보건·의료",
-      "근무분야: 의사직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "- 의사면허 취득자 또는 해당연도 취득 예정자*",
-      "* ’27.2월 의과대학 졸업(예정)자로서 ’27.3월 이내 의사면허 취득 예정자",
-      "- 인턴 추가모집 시 의무사관후보생으로 지원하려는 자 또는 선발된 자는 지원 불가",
-      "- 의무사관후보생으로 지원하려는 자 또는 선발된 자의 경우 병역법상의 연령제한 까지 수련과정을 모두 마칠 수 있어야 함",
-      "- 공단 인사규정 제18조에 의한 결격사유에 해당하지 않는 자",
-      "- 아동·청소년의 성보호에 관한 법률 제 56조 제1항(아동·청소년 관련 기관 등에서의 취업제한 등)에 해당되지 않는 자",
-      "- 노인복지법 제39조의17(노인관련기관의 취업제한 등)에 해당되지 않는 자",
-      "- 수련 중인 전공의가 인턴 및 레지던트 1년차로 지원하려는 경우 해당 원서 교부 및 접수기간 전까지(레지던트 모집의 경우, 레지던트 필기시험 원서 교부 및 접수기간 전까지) 소속 병원(기관)에서 수련중단(사직) 확인서류 (공문, 증빙자료 등)를 수련환경평가위원회 사무국에 제출하여야 함. 다만, 수료 예정년차인 레지던트가 다른 전문과목을 지원하려는 경우에는 수련중단(사직) 없이 지원 가능",
-      "<응시제한 및 기타 유의사항>",
-      "- 1개 병원에만 지원 가능(이중 지원 불가)",
-      "① 1차(서류전형)",
-      "- 서류접수 : 2027. 2. 1.(월) ～ 2. 2.(화), 17:00까지",
-      "- 접수장소 : 전남광주 광산구 첨단월봉로 99, 광주보훈병원",
-      "교육연구실(방문접수), ※ 방문 시 인적성검사 실시",
-      "② 2차(필기전형)",
-      "- 의사국가고시 전환성적으로 갈음"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -11736,7 +11624,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307445",
@@ -11748,16 +11636,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "경영·회계·사무",
-      "행정직",
       "청년인턴(채용형)"
     ],
     "employmentType": "채용형 인턴",
     "location": "강원",
     "detailLocation": "강원",
-    "headcount": "1명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-25",
     "applicationEnd": "2026-12-03",
     "schedules": [
@@ -11784,24 +11670,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 춘천권역(행정1)\n표준직무(NCS): 경영·회계·사무",
+    "summary": "주택관리공단(주) 채용형 인턴 채용공고(주택관리공단 강원지사)",
     "mainDuties": [
-      "춘천권역(행정1)",
-      "표준직무(NCS): 경영·회계·사무",
-      "근무분야: 행정직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ 응시자격",
-      "· 학력, 어학, 성별, 연령 : 제한없음",
-      "· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능",
-      "· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자",
-      "○ 채용절차",
-      "1. 채용공고",
-      "2. 입사지원서 작성 및 제출",
-      "3. 1차 서류전형",
-      "4. 1차 서류전형 합격자 발표",
-      "5. 2차 면접전형"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -11813,7 +11687,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307444",
@@ -11896,7 +11770,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307443",
@@ -11983,7 +11857,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307317",
@@ -12067,7 +11941,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307369",
@@ -12145,7 +12019,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307368",
@@ -12220,7 +12094,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307367",
@@ -12294,7 +12168,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307366",
@@ -12366,7 +12240,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307364",
@@ -12442,7 +12316,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307362",
@@ -12518,7 +12392,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307361",
@@ -12596,7 +12470,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307360",
@@ -12679,7 +12553,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307359",
@@ -12757,7 +12631,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307358",
@@ -12835,7 +12709,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307357",
@@ -12912,7 +12786,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307353",
@@ -12997,7 +12871,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307288",
@@ -13075,7 +12949,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307351",
@@ -13154,7 +13028,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307289",
@@ -13233,7 +13107,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307346",
@@ -13311,7 +13185,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307345",
@@ -13397,7 +13271,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307344",
@@ -13483,7 +13357,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307342",
@@ -13566,7 +13440,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307290",
@@ -13645,7 +13519,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307300",
@@ -13724,7 +13598,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307347",
@@ -13804,7 +13678,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307392",
@@ -13889,7 +13763,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307395",
@@ -13966,7 +13840,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307399",
@@ -13975,20 +13849,17 @@
     "orgType": "공공기관",
     "title": "[소백산북부] 2027년 소백산북부 국립공원지킴이(녹색순찰대) 모집 공고",
     "categories": [
-      "chem_env"
+      "admin_biz"
     ],
     "subDomainTags": [
-      "경비·청소",
-      "환경·에너지·안전",
-      "계약직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "충북",
     "detailLocation": "충북",
-    "headcount": "6명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-24",
     "applicationEnd": "2026-12-08",
     "schedules": [
@@ -14015,23 +13886,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 국립공원지킴이(녹색순찰대)\n표준직무(NCS): 경비·청소, 환경·에너지·안전",
+    "summary": "국립공원공단 [소백산북부] 2027년 소백산북부 국립공원지킴이(녹색순찰대) 모집 공고",
     "mainDuties": [
-      "국립공원지킴이(녹색순찰대)",
-      "표준직무(NCS): 경비·청소, 환경·에너지·안전",
-      "근무분야: 계약직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "- 학력, 전공, 나이 제한 없음(만18세이상)",
-      "- 공단 인사규정 제18조(결격사유)에 해당되지 않는 자",
-      "- 소득, 자산 기준 초과자는 참여 제한",
-      "- 직접일자리사업 반복 및 중복 참여자는 참여 제한",
-      "(서류전형)",
-      "- 서류심사 기준에 의거 고득점자 순 선발",
-      "- 선발인원: 채용 예정인원의 3배수 선발",
-      "- 동점자 처리기준: 전원 합격 후 면접전형 진행",
-      "(면접전형 및 최종합격자 선발)",
-      "- 평가기준: 직업기초역량(40%), 직무수행역량(60%), 가감점 ※ 과락기준 운영"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -14043,7 +13903,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307400",
@@ -14120,7 +13980,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307401",
@@ -14197,7 +14057,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307402",
@@ -14276,7 +14136,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307403",
@@ -14364,7 +14224,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307394",
@@ -14449,7 +14309,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307404",
@@ -14531,7 +14391,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307393",
@@ -14612,7 +14472,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307391",
@@ -14689,7 +14549,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307390",
@@ -14764,7 +14624,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307389",
@@ -14849,7 +14709,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307388",
@@ -14934,7 +14794,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307387",
@@ -15011,7 +14871,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307382",
@@ -15089,7 +14949,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307373",
@@ -15166,7 +15026,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307374",
@@ -15242,7 +15102,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307375",
@@ -15322,7 +15182,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307378",
@@ -15399,7 +15259,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307379",
@@ -15477,7 +15337,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307380",
@@ -15489,14 +15349,16 @@
       "admin_biz"
     ],
     "subDomainTags": [
+      "보건·의료",
+      "계약직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "경남",
     "detailLocation": "경남",
-    "headcount": "공고문 참조",
-    "experienceLevel": "신입/경력",
-    "educationRequired": "공고문 참조",
+    "headcount": "1명",
+    "experienceLevel": "신입",
+    "educationRequired": "학력무관",
     "applicationStart": "2026-11-24",
     "applicationEnd": "2026-12-04",
     "schedules": [
@@ -15523,12 +15385,23 @@
         "maxChars": 800
       }
     ],
-    "summary": "근로복지공단 [창원병원] 기간제 의사(영상의학과) 채용 공고",
+    "summary": "모집직종(1개 분야): 기간제 의사_영상의학과\n표준직무(NCS): 보건·의료",
     "mainDuties": [
-      "세부 직무기술서 및 채용공고문 참조"
+      "기간제 의사_영상의학과",
+      "표준직무(NCS): 보건·의료",
+      "근무분야: 계약직"
     ],
     "qualifications": [
-      "세부 지원자격은 채용공고문 및 직무기술서 참조"
+      "ㅇ 채용분야별 응시자격",
+      "- 영상의학과: 영상의학과 전문의 자격 소지자",
+      "* 응시자격은 응시원서 마감일 기준",
+      "ㅇ 병역사항: 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는자",
+      "※ 현재 군복무 중인 경우 임용예정일 이전 전역이 가능한 자",
+      "ㅇ 연령요건: 제한없음",
+      "ㅇ 전형방법 : 서류전형(1차) → 면접전형(2차)",
+      "- 1차 : 응시 자격기준 해당자 전원 합격 처리",
+      "- 2차 : 개별 면접 실시(내부 및 외부위원 구성)",
+      "* 자세한 사항은 첨부파일의 채용공고문을 참조하시기 바랍니다."
     ],
     "preferredCerts": [
       "전기기사",
@@ -15540,7 +15413,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307397",
@@ -15625,7 +15498,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307383",
@@ -15701,7 +15574,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307384",
@@ -15775,7 +15648,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307385",
@@ -15852,7 +15725,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307386",
@@ -15931,7 +15804,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307398",
@@ -16009,7 +15882,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307320",
@@ -16082,7 +15955,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307319",
@@ -16170,7 +16043,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307316",
@@ -16246,7 +16119,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307322",
@@ -16321,7 +16194,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307321",
@@ -16397,7 +16270,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307315",
@@ -16468,7 +16341,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307314",
@@ -16539,7 +16412,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307307",
@@ -16620,7 +16493,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307372",
@@ -16734,7 +16607,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307269",
@@ -16812,7 +16685,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307284",
@@ -16821,21 +16694,17 @@
     "orgType": "공공기관",
     "title": "2026년도 제5차 신입사원(고졸수준) 선발",
     "categories": [
-      "elec_hardware",
-      "mech_material"
+      "admin_biz"
     ],
     "subDomainTags": [
-      "기계",
-      "전기·전자",
-      "기술직",
       "정규직"
     ],
     "employmentType": "정규직",
-    "location": "부산, 울산, 경기, 강원, 충북, 경북, 경남, 전북, 전남광주",
-    "detailLocation": "부산, 울산, 경기, 강원, 충북, 경북, 경남, 전북, 전남광주",
-    "headcount": "40명",
-    "experienceLevel": "신입",
-    "educationRequired": "고졸",
+    "location": "부산 외 8",
+    "detailLocation": "부산 외 8",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-23",
     "applicationEnd": "2026-12-08",
     "schedules": [
@@ -16862,32 +16731,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(2개 분야): 기계 / 전기전자\n표준직무(NCS): 기계, 전기·전자",
+    "summary": "한국수력원자력(주) 2026년도 제5차 신입사원(고졸수준) 선발",
     "mainDuties": [
-      "기계",
-      "전기전자",
-      "표준직무(NCS): 기계, 전기·전자",
-      "근무분야: 기술직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "1. 대상: 다음 조건을 모두 만족하는 자",
-      "○ '26년 현재 마이스터고 또는 원자력발전소 소재 기초지자체 특성화고 재학생",
-      "○ 선발분야(기계, 전기전자) 관련학과 2학년에 재학 중인 자",
-      "※ 선발분야 관련학과: 국가기술자격 종목별 관련학과 지정 고시(고용노동부 고시 2012-49호)의 학과 명칭 기준을 준용 또는 관련 자격증 취득이 가능한 교육과정 확인",
-      "2. 자격: 다음 각 호의 어느 하나에 해당하는 자로 해당 학교장 추천을 받은 자",
-      "○ 학과 2학년 1학기 성적까지 학업성적이 상위 30% 이내인 자",
-      "○ 우리 회사 선발분야별 관련 직종 기능경기대회 입상자 중 아래 해당자",
-      "- 전국/지방 기능경기대회 3위 이내 입상자",
-      "- 고용노동부장관이 인정하는 기능경기대회 입상자(대회별 최고 득점자 1명(1팀))",
-      "※ 입상경력은 고등학교 재학 중 수상한 것에 한함",
-      "3. 연령/병역: 제한없음",
-      "※ 기타 자세한 사항은 모집요강 참조",
-      "1. 전형절차",
-      "가. 입사지원서 작성",
-      "- 학교별 추천서류에 따라 추천인원 정보가 입력된 이후 입사지원서 작성 가능",
-      "※ 추천인원 정보 입력은 학교별 추천서류를 기준으로 당사에서 진행",
-      "- 채용홈페이지에서 반드시 입사지원서를 작성·제출하여야 함",
-      "※ 자기소개서는 1차 전형 합격자 발표 후 작성 및 제출(미제출시 2차 전형 응시 불가)"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -16899,7 +16748,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307272",
@@ -16911,16 +16760,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "경영·회계·사무",
-      "행정직, 사무직",
       "청년인턴(체험형)"
     ],
     "employmentType": "채용형 인턴",
     "location": "경기",
     "detailLocation": "경기",
-    "headcount": "8명",
-    "experienceLevel": "신입",
-    "educationRequired": "고졸, 대졸(2~3년), 대졸(4년), 석사, 박사",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-23",
     "applicationEnd": "2026-12-08",
     "schedules": [
@@ -16947,28 +16794,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 2027년 상반기 글로벌연수사업 모니터링 인턴 모집\n표준직무(NCS): 경영·회계·사무",
+    "summary": "한국국제협력단 2027년 상반기 KOICA 글로벌연수사업 모니터링 인턴 모집",
     "mainDuties": [
-      "2027년 상반기 글로벌연수사업 모니터링 인턴 모집",
-      "표준직무(NCS): 경영·회계·사무",
-      "근무분야: 행정직, 사무직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "가. 「청년고용촉진 특별법 및 시행령」 제2조에 의한 청년(만34세 이하)",
-      "* 「제대군인지원에 관한 법률」 제16조에 따라 응시연령 상한연장 ※공고문 본문 참고",
-      "나. 한국국제협력단 「인사규정」 제19조의 채용결격사유에 해당되지 않는 자 ※붙임 2. 채용결격사유 참고",
-      "다. 근무기간 내 만근 가능한 자(입사유예불가/중도포기 시 미수료 처리)",
-      "라. 공인영어성적이 다음 어느 하나의 기준 이상인 자",
-      "- TOEIC : 750점/ TOEIC Speaking : IM2 또는 120 / OPIc : IM2 / New TEPS : 285점/ TOEFL(IBT) : 85점",
-      "* 입사지원 마감일(‘26.12.8.) 기준으로 유효기간이 남아있는 성적에 한하며, 조회 및 확인이 불가능한 국외시험, 특별시험 등의 성적은 불인정",
-      "* 유효기간이 만료된 어학성적 중 국가공무원채용시스템/통합채용포털(gongmuwon.gosi.kr)에 사전 등록한 어학성적으로 인정 기간이 유효한 경우, 정부24를 통해 “어학성적 사전등록 확인서 교부” 신청 후 발급하여 제출필요 (2026.11.23. 이후 발급분만 인정) ※붙임5. 서류심사 기준표 참고",
-      "* 한국국제협력단은 해외 개발도상국가의 빈곤감소와 삶의 질 향상을 위해 개발협력을 수행하는 기관으로 글로벌연수사업 연수과정 모니터링 직무의 경우 영어를 활용한 업무 교류가 수반됨에 따라 일상 회화가 가능한 수준의 외국어 구사능력을 요구하고 있으며, 이에 따라 채용 시 어학성적을 요구하고 있음",
-      "□ 서류전형",
-      "ㅇ심사대상 : 기한 내에 서류를 제출한 지원자 전원",
-      "ㅇ심사기준 : 자격부합도(40), 지원서충실도(60), 가산점",
-      "ㅇ선발방식 : 합계 70점 이상자 중 고득점순으로 선발",
-      "ㅇ선발인원 : 최종합격인원의 5배수 선발",
-      "□ 면접전형"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -16980,7 +16811,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307323",
@@ -16992,16 +16823,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "운전·운송",
-      "기타(안전순찰원)",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "강원",
     "detailLocation": "강원",
-    "headcount": "1명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-23",
     "applicationEnd": "2026-11-30",
     "schedules": [
@@ -17017,7 +16846,7 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "서류 5배수",
+      "documentQuota": "공고문 기준",
       "isDocumentPassAll": false,
       "writtenQuota": "전형별 선발"
     },
@@ -17028,22 +16857,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 안전순찰원\n표준직무(NCS): 운전·운송",
+    "summary": "한국도로공사 한국도로공사 춘천지사 기간제근로자(안전순찰원) 채용공고",
     "mainDuties": [
-      "안전순찰원",
-      "표준직무(NCS): 운전·운송",
-      "근무분야: 기타(안전순찰원)"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "o 연령, 성별, 학력 제한 없음",
-      "o 제1종 보통면허 취득 후 운전경력 1년 이상인 자로 차량 운전이 가능한 자",
-      "(채용 공고일부터 근무시작일까지 법률 또는 법원의 판결에 의하여 제1종 보통 운전면허가 취소 또는 정지되지 아니한 자)",
-      "o 우리공사 기간제근로자관리예규 제6조의1 제2항의 결격사유가 없는 자",
-      "o 채용일부터 휴일 및 야간 근무수행이 가능한 자",
-      "서류전형 : 서류심사 결과 고득점자 순으로 최종선발인원의 5배수 이내 선발(동점자 전원 선발)",
-      "o 면접전형 : 집단면접",
-      "o 최종발표 : 서류전형, 면접전형 합계 고득점자 순",
-      "- 동점자 처리 : ① 취업지원대상자 ② 면접전형 ③ 서류전형"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -17055,7 +16874,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307324",
@@ -17134,7 +16953,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307339",
@@ -17211,7 +17030,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307340",
@@ -17290,7 +17109,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307341",
@@ -17370,7 +17189,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307343",
@@ -17454,7 +17273,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307354",
@@ -17531,7 +17350,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307338",
@@ -17604,7 +17423,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307336",
@@ -17613,20 +17432,17 @@
     "orgType": "공공기관",
     "title": "상주적십자병원 직원(정규직 간호조무사, 정규직 기술원, 비정규직 간호사, 비정규직 임상병리사) 모집 공고",
     "categories": [
-      "chem_env"
+      "admin_biz"
     ],
     "subDomainTags": [
-      "보건·의료",
-      "환경·에너지·안전",
-      "기술직, 간호직, 보건직, 기능직",
       "비정규직 외 1"
     ],
     "employmentType": "계약직/체험형",
     "location": "경북",
     "detailLocation": "경북",
-    "headcount": "6명",
-    "experienceLevel": "신입",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-23",
     "applicationEnd": "2026-12-09",
     "schedules": [
@@ -17653,26 +17469,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(4개 분야): 정규직 간호조무사 / 정규직 기술원 / 비정규직 간호사 / 비정규직 임상병리사\n표준직무(NCS): 보건·의료, 환경·에너지·안전",
+    "summary": "대한적십자사 상주적십자병원 직원(정규직 간호조무사, 정규직 기술원, 비정규직 간호사, 비정규직 임상병리사) 모집 공고",
     "mainDuties": [
-      "정규직 간호조무사",
-      "정규직 기술원",
-      "비정규직 간호사",
-      "비정규직 임상병리사",
-      "표준직무(NCS): 보건·의료, 환경·에너지·안전",
-      "근무분야: 기술직, 간호직, 보건직, 기능직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "O 정규직 간호조무사 : 간호조무사 자격증 소지자",
-      "O 정규직 기술원 : 산업안전산업기사 이상 자격증 소지자",
-      "O 비정규직 간호사 : 간호사 면허증 소지자, 운전면허증(2종 보통 이상) 소지자",
-      "O 비정규직 임상병리사 : 임상병리사 면허증 소지자",
-      "O 접수기간 : 2026. 11. 23.(월) ~ 12. 9.(수) 18:00",
-      "O 서류심사 합격자 발표 : 2026. 12. 16.(수) 15:00",
-      "O 면접전형 : 2026. 12. 22.(화)",
-      "O 최종합격자 발표 : 2026. 12. 29.(화) 15:00",
-      "O 임용예정일 : 2027. 1. 4.(월)",
-      "※ 각종 제출 서류에 ‘사진, 생년월일, 성별, 학교명’이 들어가는 부분은 삭제 후 제출"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -17684,7 +17486,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307355",
@@ -17761,7 +17563,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307356",
@@ -17838,7 +17640,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307335",
@@ -17927,7 +17729,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307334",
@@ -18008,7 +17810,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307331",
@@ -18098,7 +17900,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307330",
@@ -18179,7 +17981,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307329",
@@ -18258,7 +18060,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307328",
@@ -18335,7 +18137,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307327",
@@ -18411,7 +18213,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307326",
@@ -18489,7 +18291,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307274",
@@ -18562,7 +18364,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307275",
@@ -18636,7 +18438,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307271",
@@ -18713,7 +18515,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307268",
@@ -18797,7 +18599,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307267",
@@ -18881,7 +18683,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307266",
@@ -18965,7 +18767,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307265",
@@ -19049,7 +18851,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307264",
@@ -19133,7 +18935,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307263",
@@ -19217,7 +19019,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307262",
@@ -19301,7 +19103,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307259",
@@ -19385,7 +19187,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307257",
@@ -19469,7 +19271,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307230",
@@ -19549,7 +19351,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307219",
@@ -19628,7 +19430,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'의료기기' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307182",
@@ -19713,7 +19515,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307178",
@@ -19791,7 +19593,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307176",
@@ -19869,7 +19671,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307094",
@@ -19955,7 +19757,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307276",
@@ -20050,7 +19852,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307278",
@@ -20126,7 +19928,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307313",
@@ -20200,7 +20002,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307309",
@@ -20274,7 +20076,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307312",
@@ -20286,16 +20088,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "보건·의료",
-      "보건직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "인천",
     "detailLocation": "인천",
-    "headcount": "1명",
-    "experienceLevel": "신입",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-20",
     "applicationEnd": "2026-12-07",
     "schedules": [
@@ -20322,22 +20122,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 보건직 물리치료사\n표준직무(NCS): 보건·의료",
+    "summary": "대한적십자사 경인권역재활병원 비정규직(대체인력) 물리치료사(3) 채용 공고(2027.1.1.)",
     "mainDuties": [
-      "보건직 물리치료사",
-      "표준직무(NCS): 보건·의료",
-      "근무분야: 보건직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ (필수) 물리치료사 면허증 소지자",
-      "○ (필수) NDT, 보바스, PNF, TONA 중 1개 이상 자격 소지자(120시간 이상 이수)",
-      "※ 중추신경계발달재활치료 심평원 청구 가능 자격 확인",
-      "1. 접수기간 : 2026. 11. 20. ~ 2026. 12. 7.",
-      "2. 서류전형 발표 : 2026. 12. 10.",
-      "3. 면접전형 : 2026. 12.15.",
-      "4. 최종합격자 발표 : 2026. 12. 22.",
-      "5. 임용예정일 : 2027. 1. 1.",
-      "○ 1차 서류전형 : 모집인원의 5배수"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -20349,7 +20139,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307311",
@@ -20425,7 +20215,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307305",
@@ -20493,7 +20283,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307304",
@@ -20572,7 +20362,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307303",
@@ -20650,7 +20440,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307310",
@@ -20726,7 +20516,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307299",
@@ -20809,7 +20599,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307298",
@@ -20892,7 +20682,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307280",
@@ -20976,7 +20766,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307281",
@@ -21053,7 +20843,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307306",
@@ -21131,7 +20921,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307282",
@@ -21217,7 +21007,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307285",
@@ -21317,7 +21107,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307287",
@@ -21400,7 +21190,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307291",
@@ -21478,7 +21268,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307297",
@@ -21552,7 +21342,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307292",
@@ -21628,7 +21418,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307181",
@@ -21700,7 +21490,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307109",
@@ -21790,7 +21580,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307114",
@@ -21876,7 +21666,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307115",
@@ -21955,7 +21745,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307116",
@@ -22033,7 +21823,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307118",
@@ -22120,7 +21910,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307125",
@@ -22198,7 +21988,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307128",
@@ -22277,7 +22067,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307131",
@@ -22366,7 +22156,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307133",
@@ -22444,7 +22234,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307136",
@@ -22537,7 +22327,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307165",
@@ -22627,7 +22417,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307166",
@@ -22706,7 +22496,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307135",
@@ -22799,7 +22589,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307103",
@@ -22886,7 +22676,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307007",
@@ -22963,7 +22753,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307012",
@@ -23053,7 +22843,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307025",
@@ -23149,7 +22939,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307038",
@@ -23244,7 +23034,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307041",
@@ -23338,7 +23128,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307042",
@@ -23427,7 +23217,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307047",
@@ -23515,7 +23305,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307048",
@@ -23596,7 +23386,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307063",
@@ -23685,7 +23475,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307064",
@@ -23765,7 +23555,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307066",
@@ -23844,7 +23634,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307068",
@@ -23933,7 +23723,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307073",
@@ -24019,7 +23809,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307085",
@@ -24105,7 +23895,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307091",
@@ -24197,7 +23987,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307095",
@@ -24276,7 +24066,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307100",
@@ -24357,7 +24147,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307188",
@@ -24437,7 +24227,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307198",
@@ -24523,7 +24313,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307224",
@@ -24610,7 +24400,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307215",
@@ -24691,7 +24481,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307218",
@@ -24775,7 +24565,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307252",
@@ -24875,7 +24665,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307225",
@@ -24887,14 +24677,16 @@
       "admin_biz"
     ],
     "subDomainTags": [
+      "보건·의료",
+      "행정직, 간호직, 보건직",
       "정규직"
     ],
     "employmentType": "정규직",
     "location": "부산",
     "detailLocation": "부산",
-    "headcount": "공고문 참조",
-    "experienceLevel": "신입/경력",
-    "educationRequired": "공고문 참조",
+    "headcount": "33명",
+    "experienceLevel": "신입",
+    "educationRequired": "학력무관",
     "applicationStart": "2026-11-19",
     "applicationEnd": "2026-12-03",
     "schedules": [
@@ -24910,8 +24702,8 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "공고문 기준",
-      "isDocumentPassAll": false,
+      "documentQuota": "서류 적부",
+      "isDocumentPassAll": true,
       "writtenQuota": "전형별 선발"
     },
     "coverLetterQuestions": [
@@ -24921,12 +24713,33 @@
         "maxChars": 800
       }
     ],
-    "summary": "부산대학교병원 2026년도 일반직(간호, 행정, 보건직) 신규직원 블라인드 공개채용 모집 공고",
+    "summary": "모집직종(3개 분야): 간호직(진료지원간호사) / 행정직(의료사회복지사) / 보건직(방사선사)\n표준직무(NCS): 보건·의료",
     "mainDuties": [
-      "세부 직무기술서 및 채용공고문 참조"
+      "간호직(진료지원간호사)",
+      "행정직(의료사회복지사)",
+      "보건직(방사선사)",
+      "표준직무(NCS): 보건·의료",
+      "근무분야: 행정직, 간호직, 보건직"
     ],
     "qualifications": [
-      "세부 지원자격은 채용공고문 및 직무기술서 참조"
+      "[간호직(진료지원간호사)]",
+      "1.간호사 면허증 소지자",
+      "2.병원·종합병원 또는 군병원 임상 경력 3년 이상인 자",
+      "3. 야간 및 교대근무 가능자",
+      "[행정직(의료사회복지사)]",
+      "1.의료사회복지사 자격증 소지자",
+      "2.영어능력검정시험 성적 소지자",
+      "[보건직(방사선사)]",
+      "1.방사선사 면허증 소지자",
+      "2.영어능력검정시험 성적 소지자",
+      "<영어능력검정시험 기준표>",
+      "-행정직: TOEIC 700점, TOEIC Speaking 120점(Intermediate Mid 2), TOEFL-IBT 79점, NEW TEPS 300점",
+      "1. 전형절차",
+      "- 1차 서류전형(적격여부) → 2차 실무(실기) 및 면접전형 → 최종합격자발표",
+      "2. 전형단계별 선발예정 배수 및 평가방법",
+      "- 1차(서류전형): 서류적격여부 확인, 블라인드 및 필수응시자격 확인",
+      "- 2차(실무(실기) 및 면접전형): 실무(실기)전형(60점), 면접전형(40점), 선발예정인원의 1배수",
+      "- 최종합격자 발표 : 제출서류 적격 확인"
     ],
     "preferredCerts": [
       "전기기사",
@@ -24938,7 +24751,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307226",
@@ -25016,7 +24829,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307227",
@@ -25090,7 +24903,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307229",
@@ -25181,7 +24994,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307231",
@@ -25258,7 +25071,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307232",
@@ -25343,7 +25156,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307234",
@@ -25428,7 +25241,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307236",
@@ -25514,7 +25327,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307237",
@@ -25590,7 +25403,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307238",
@@ -25693,7 +25506,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307240",
@@ -25775,7 +25588,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307242",
@@ -25855,7 +25668,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307243",
@@ -25940,7 +25753,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307246",
@@ -26014,7 +25827,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307254",
@@ -26099,7 +25912,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307253",
@@ -26174,7 +25987,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307248",
@@ -26249,7 +26062,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307249",
@@ -26321,7 +26134,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307250",
@@ -26394,7 +26207,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307251",
@@ -26470,7 +26283,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307212",
@@ -26542,7 +26355,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307208",
@@ -26621,7 +26434,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306990",
@@ -26630,30 +26443,18 @@
     "orgType": "공공기관",
     "title": "국방과학연구소 '27년 상반기 임용 공개채용",
     "categories": [
-      "admin_biz",
-      "elec_hardware",
       "mech_material",
-      "it_sw",
-      "civil_arch",
-      "chem_env",
-      "emc_auto_def",
-      "rf_telecom"
+      "emc_auto_def"
     ],
     "subDomainTags": [
-      "사업관리",
-      "경영·회계·사무",
-      "법률·경찰·소방·교도·국방",
-      "경비·청소",
-      "음식서비스",
-      "일반직, 행정직, 사무직, 관리직, 연구직, 기술직, 시설직, 전산직, 기능직, 안전직, 계약직",
       "무기계약직 외 2"
     ],
     "employmentType": "무기계약직",
-    "location": "서울, 대전, 강원, 충남, 경남, 세종",
-    "detailLocation": "서울, 대전, 강원, 충남, 경남, 세종",
-    "headcount": "162명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관, 고졸, 대졸(4년), 석사, 박사",
+    "location": "서울 외 5",
+    "detailLocation": "서울 외 5",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-18",
     "applicationEnd": "2026-12-02",
     "schedules": [
@@ -26680,36 +26481,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(8개 분야): 연구직(정규직) / 기술직(정규직) / 관리직(정규직) / 기술기사직(정규직) / 전문계약직(일반) / 전문계약직(육아휴직대체) / 전문계약직(고경력 전문인력) / 기능원(무기계약직)\n표준직무(NCS): 사업관리, 경영·회계·사무, 법률·경찰·소방·교도·국방, 경비·청소, 음식서비스, 건설, 기계, 재료, 화학, 전기·전자, 정보통신, 환경·에너지·안전, 연구",
+    "summary": "국방과학연구소 국방과학연구소 '27년 상반기 임용 공개채용",
     "mainDuties": [
-      "연구직(정규직)",
-      "기술직(정규직)",
-      "관리직(정규직)",
-      "기술기사직(정규직)",
-      "전문계약직(일반)",
-      "전문계약직(육아휴직대체)",
-      "전문계약직(고경력 전문인력)",
-      "기능원(무기계약직)",
-      "표준직무(NCS): 사업관리, 경영·회계·사무, 법률·경찰·소방·교도·국방, 경비·청소, 음식서비스, 건설, 기계, 재료, 화학, 전기·전자, 정보통신, 환경·에너지·안전, 연구",
-      "근무분야: 일반직, 행정직, 사무직, 관리직, 연구직, 기술직, 시설직, 전산직, 기능직, 안전직, 계약직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ 일반사항",
-      "- 응시연령 제한은 없으며, 국가공무원법 제33조의 결격 사유가 없는 자(단, 정규직 정년은 만 61세임)",
-      "- 모든 지원자는 임용예정일(’27.3.16.)부터 근무 가능자에 한하여 지원 가능함.",
-      "- 남자는 병역필(’27.3.15.이전 전역예정자 포함.), 병역면제자, 전문연구원 전직 가능자, 전문연구요원 보충역 편입 가능자에 한함.",
-      "* 전문연구요원 전직 및 보충역 편입은 모든 연구직 응시코드에 지원 가능함.(현역 편입은 지원 불가)",
-      "* 보충역 편입자는 합격 후 보충역 판정 증빙서류 제출 필수",
-      "* 법령 및 관련 규정 상 전문연구요원 전직 또는 보충역 편입 요건에 해당하지 않을 경우, 임용을 취소함.",
-      "- 금번 공채에는 보훈특별고용 소요가 없음.",
-      "- 국가공무원법 제26조의3 및 공무원 임용령 제4조에 근거하여 외국인은 지원이 제한되며, 복수국적자의 경우",
-      "임용 후 3개월 이내에 외국국적을 포기하여야 함.",
-      "- 조리업무 유관 직무에 해당하는 경우 공무원채용신체검사서를 제출해야 함.",
-      "- 연구소에 재직 중인 정규직이 정규직 동일 직종에 지원하는 것은 불가함.",
-      "<전형절차&방법>",
-      "-1차(서류전형) : 응시코드별 3배수 이내",
-      "-2차(인성검사/면접전형) : 응시코드별 1배수 이내(대면인성검사 / 면접일에 현장 응시예정)",
-      "-3차(신원조사/전형결과 심의) : 최종합격"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -26721,7 +26498,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307209",
@@ -26799,7 +26576,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306766",
@@ -26877,7 +26654,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307177",
@@ -26965,7 +26742,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307555",
@@ -27049,7 +26826,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307217",
@@ -27130,7 +26907,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307093",
@@ -27207,7 +26984,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307207",
@@ -27296,7 +27073,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307202",
@@ -27380,7 +27157,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307201",
@@ -27460,7 +27237,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307199",
@@ -27550,7 +27327,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307211",
@@ -27635,7 +27412,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307210",
@@ -27744,7 +27521,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307247",
@@ -27830,7 +27607,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307189",
@@ -27915,7 +27692,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307170",
@@ -27988,7 +27765,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307051",
@@ -28064,7 +27841,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307190",
@@ -28148,7 +27925,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307193",
@@ -28232,7 +28009,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307194",
@@ -28241,20 +28018,17 @@
     "orgType": "공공기관",
     "title": "2026년 한국도로공사 전문직(사옥안전관리자) 채용 공고",
     "categories": [
-      "civil_arch",
-      "chem_env"
+      "civil_arch"
     ],
     "subDomainTags": [
-      "환경·에너지·안전",
-      "전문직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "경북",
     "detailLocation": "경북",
-    "headcount": "1명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "대졸(2~3년), 대졸(4년), 석사, 박사",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-18",
     "applicationEnd": "2026-12-02",
     "schedules": [
@@ -28281,31 +28055,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 전문직(사옥안전관리자)\n표준직무(NCS): 환경·에너지·안전",
+    "summary": "한국도로공사 2026년 한국도로공사 전문직(사옥안전관리자) 채용 공고",
     "mainDuties": [
-      "전문직(사옥안전관리자)",
-      "표준직무(NCS): 환경·에너지·안전",
-      "근무분야: 전문직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "[기본요건]",
-      "o 연령·성별 제한 없음 (단, 공사 정년(만 60세)에 도달하는 자 제외)",
-      "o 공사 인사규정 제8조의 결격 사유가 없는 자",
-      "o 임용 예정일(2027년 1월 중)로부터 근무지(본사)에서 계속 근무 가능한 자",
-      "o 남자의 경우 병역필 또는 면제자(병역특례 근무 중인 자 제외)",
-      "- 임용 예정일(2027년 1월 중) 이전 전역 예정자 포함",
-      "[자격요건]",
-      "산업안전보건법 시행령 제 조 별표 17 ( 4)에 따른 안전관리자의 자격(제1호~제5호) 중 하나 이상의 자격을 충족하는 자",
-      "① 산업안전지도사 자격을 가진 사람",
-      "② 산업안전산업기사 이상의 자격을 취득한 사람",
-      "③ 건설안전산업기사 이상의 자격을 취득한 사람",
-      "④ 4년제 대학 이상의 학교에서 산업안전 관련 학위를 취득한 사람",
-      "제1차 : 서류전형",
-      "- 선발인원 : 최종 선발인원의 5배수(동점자 전원 선발)",
-      "- 선발기준 : 자격요건을 갖춘 자 중 서류심사 결과 고득점자 순",
-      "- 서류심사 : 자격증 및 학력(20점), 역량기술서(10점), 직무수행계획서(10점) 평가 합계",
-      "제2차 : 조직적합도 검사 및 면접전형",
-      "- 전형대상 : 서류전형 통과자 중 조직적합도 검사 실시 완료자"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -28317,7 +28072,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307174",
@@ -28407,7 +28162,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307196",
@@ -28494,7 +28249,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307175",
@@ -28575,7 +28330,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306873",
@@ -28673,7 +28428,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307206",
@@ -28750,7 +28505,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306972",
@@ -28831,7 +28586,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306973",
@@ -28924,7 +28679,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306974",
@@ -29012,7 +28767,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306988",
@@ -29097,7 +28852,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307153",
@@ -29181,7 +28936,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306997",
@@ -29263,7 +29018,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307060",
@@ -29355,7 +29110,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307195",
@@ -29433,7 +29188,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307039",
@@ -29510,7 +29265,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307097",
@@ -29585,7 +29340,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307098",
@@ -29597,17 +29352,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "사업관리",
-      "농림어업",
-      "계약직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "전북",
     "detailLocation": "전북",
-    "headcount": "1명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-17",
     "applicationEnd": "2026-12-03",
     "schedules": [
@@ -29623,8 +29375,8 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "서류 적부",
-      "isDocumentPassAll": true,
+      "documentQuota": "공고문 기준",
+      "isDocumentPassAll": false,
       "writtenQuota": "전형별 선발"
     },
     "coverLetterQuestions": [
@@ -29634,25 +29386,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 계약직(육아휴직 대체인력)\n표준직무(NCS): 사업관리, 농림어업",
+    "summary": "한국농어촌공사 한국농어촌공사 새만금사업단 계약직(육아휴직 대체인력) 채용 공고",
     "mainDuties": [
-      "계약직(육아휴직 대체인력)",
-      "표준직무(NCS): 사업관리, 농림어업",
-      "근무분야: 계약직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "1. 학력, 전공, 성별, 연령 제한 없음",
-      "2. 임용예정일(2026. 12. 24.)부터 즉시 업무 종사 가능자",
-      "3. 공사 인사규정 제9조의 임용 결격 사유가 없는 자",
-      "4. 남자의 경우, 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "5. 지역제한 없음, 다만 근무지로 출퇴근 가능자(통근버스, 숙식 미제공)",
-      "6. 우대사항 없음(3인 이하 채용인 경우 관련법에 의거 취업지원대상자 가점 미부여)",
-      "1. 접수기간: 2026. 11. 17.(화) ~ 2026. 12. 3.(목) 16:00 (접수마감일 16:00까지 접수에 한함)",
-      "2. 접수방법: 채용홈페이지에서 온라인 접수(https://recruit.incruit.com/ekr)",
-      "3. 선발방법",
-      "○ 1차 서류전형(100점)",
-      "- 제출 서류를 통해 응시자의 자격·경력 및 지원서 작성적합도 등을 심사하여 적격 또는 부적격을 판단(적격자 전원 선발)",
-      "- 단, 응시인원이 채용예정 인원의 5배수 이상인 경우에는 아래의 기준에 따라 채용예정 인원의 5배수 이내로 서류전형 합격자 선발(선발예정 인원을 초과하여 동점자 발생 시, 모두 합격 처리)"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -29664,7 +29403,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307152",
@@ -29737,7 +29476,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307151",
@@ -29749,16 +29488,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "경영·회계·사무",
-      "관리직, 기술직, 기타(물류직)",
       "정규직"
     ],
     "employmentType": "정규직",
     "location": "경기",
     "detailLocation": "경기",
-    "headcount": "1명",
-    "experienceLevel": "경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-17",
     "applicationEnd": "2026-12-01",
     "schedules": [
@@ -29774,8 +29511,8 @@
       }
     ],
     "selectionQuotas": {
-      "documentQuota": "서류 적부",
-      "isDocumentPassAll": true,
+      "documentQuota": "공고문 기준",
+      "isDocumentPassAll": false,
       "writtenQuota": "전형별 선발"
     },
     "coverLetterQuestions": [
@@ -29785,26 +29522,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 기술직(물류)\n표준직무(NCS): 경영·회계·사무",
+    "summary": "(재)우체국물류지원단 2027년도 우체국물류지원단 1분기 정기채용(기술직_물류) 공고",
     "mainDuties": [
-      "기술직(물류)",
-      "표준직무(NCS): 경영·회계·사무",
-      "근무분야: 관리직, 기술직, 기타(물류직)"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "· [근무] 2027.1.11.(월)부터 근무 가능자",
-      "· [학력] 제한없음",
-      "· [자격] 제한없음",
-      "· [경력] 물류센터 현장관리(발송, 도착관리 및 인력관리 등) 3년 이상 경력자",
-      "※ 일용직, 아르바이트 제외",
-      "· [병역] 남성의 경우 채용예정일 현재 군필 또는 면제자(단, 고등학교 졸업예정자는 예외)",
-      "· [나이] 만 60세 이하(공고일 기준)",
-      "· 1차 서류전형(채용인원의 5배수): 계량(직무자격증, 경력점수) + 비계량(자기소개서) + 우대사항(가점)",
-      "· 2차 인성검사(채용인원의 5배수): 미응시자는 다음전형 응시 불가",
-      "· 3차 면접전형(채용인원의 1배수): 면접심사 평가표에 의한 평가 + 우대사항(가점)",
-      "(예비합격자 운영)",
-      "· 예비합격자는 면접전형 점수 60점 이상인 자 중 3배수까지 순위에 따라 순번을 부여하며, 최종합격자 발표일로부터 6개월간 유효함",
-      "· 최종합격자의 신체검사 부적격 판정 시 또는 임용포기 및 중도퇴사자 발생 시 차순위자 대체 채용"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -29816,7 +29539,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307150",
@@ -29899,7 +29622,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307149",
@@ -30003,7 +29726,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307147",
@@ -30086,7 +29809,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307146",
@@ -30169,7 +29892,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307145",
@@ -30240,7 +29963,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307142",
@@ -30317,7 +30040,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307141",
@@ -30390,7 +30113,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307139",
@@ -30472,7 +30195,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307134",
@@ -30561,7 +30284,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307154",
@@ -30641,7 +30364,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307132",
@@ -30734,7 +30457,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307158",
@@ -30813,7 +30536,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307130",
@@ -30893,7 +30616,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307159",
@@ -30971,7 +30694,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307099",
@@ -31049,7 +30772,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307104",
@@ -31125,7 +30848,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307106",
@@ -31210,7 +30933,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307110",
@@ -31294,7 +31017,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307111",
@@ -31377,7 +31100,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307162",
@@ -31459,7 +31182,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307161",
@@ -31541,7 +31264,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307197",
@@ -31620,7 +31343,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307160",
@@ -31699,7 +31422,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307120",
@@ -31775,7 +31498,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307121",
@@ -31853,7 +31576,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307122",
@@ -31934,7 +31657,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306890",
@@ -32011,7 +31734,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307011",
@@ -32081,7 +31804,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306979",
@@ -32172,7 +31895,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307033",
@@ -32271,7 +31994,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307036",
@@ -32353,7 +32076,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307005",
@@ -32432,7 +32155,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306981",
@@ -32508,7 +32231,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307024",
@@ -32616,7 +32339,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307044",
@@ -32694,7 +32417,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307083",
@@ -32778,7 +32501,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307089",
@@ -32852,7 +32575,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307081",
@@ -32928,7 +32651,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307078",
@@ -33002,7 +32725,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307077",
@@ -33076,7 +32799,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307075",
@@ -33148,7 +32871,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307072",
@@ -33226,7 +32949,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307071",
@@ -33308,7 +33031,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307070",
@@ -33393,7 +33116,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307069",
@@ -33480,7 +33203,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307067",
@@ -33566,7 +33289,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307090",
@@ -33640,7 +33363,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307062",
@@ -33652,17 +33375,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "사업관리",
-      "연구",
-      "연구직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "서울",
     "detailLocation": "서울",
-    "headcount": "3명",
-    "experienceLevel": "신입+경력",
-    "educationRequired": "학력무관, 석사, 박사",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-16",
     "applicationEnd": "2026-11-30",
     "schedules": [
@@ -33689,32 +33409,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(3개 분야): 수석연구원(계약직) / 연구원(계약직) / 행정원(계약직)\n표준직무(NCS): 사업관리, 연구",
+    "summary": "한국행정연구원 2026년도 제5차 직원 채용공고",
     "mainDuties": [
-      "수석연구원(계약직)",
-      "연구원(계약직)",
-      "행정원(계약직)",
-      "표준직무(NCS): 사업관리, 연구",
-      "근무분야: 연구직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ 수석연구원(계약직)",
-      "- 세부전공분야 박사학위 소지자(예정자 제외)",
-      "- 최종학위논문 외 세부전공분야 단독/제1저자/교신저자인 논문* 게재실적 2편 이상 보유자*SCI(E), SSCI, SCOPUS, 한국연구재단 등재지(접수마감일 기준 최근 5년 이내 게재한 연구실적)에 한함",
-      "○ 연구원",
-      "- 세부전공분야 석사학위 소지자(예정자 제외)",
-      "○ 행정원",
-      "- 해당 분야의 업무를 수행할 자격이 있다고 인정되는 자",
-      "○ 공통",
-      "- 임용 예정일 기준 만 60세 미만인 자",
-      "- 남자의 경우 채용공고일 기준 병역필 또는 면제자",
-      "- 임용예정일부터 근무가 가능한 자",
-      "○ 수석연구원(계약직)",
-      "- 서류심사 : 지원자격, 연구실적물(양적평가), 교육사항, 직무계획, 자기소개서 등 평가",
-      "- 인적성검사 : 서류심사 합격자 대상 온라인 인적성검사 실시(면접심사 참고용)",
-      "- 논문발표 및 면접심사 : 대표실적물 혹은 박사학위 논문 중 1개를 선정 발표, 전문성 및 조직적합성 중심 개별면접",
-      "○ 연구원(계약직)",
-      "- 서류심사 : 지원자격, 교육사항, 자기소개서 등 평가"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -33726,7 +33426,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307061",
@@ -33807,7 +33507,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307056",
@@ -33884,7 +33584,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307050",
@@ -33959,7 +33659,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307046",
@@ -34034,7 +33734,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307010",
@@ -34122,7 +33822,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307016",
@@ -34198,7 +33898,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307021",
@@ -34288,7 +33988,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307029",
@@ -34363,7 +34063,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307030",
@@ -34438,7 +34138,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307031",
@@ -34450,17 +34150,14 @@
       "admin_biz"
     ],
     "subDomainTags": [
-      "경영·회계·사무",
-      "사회복지·종교",
-      "일반직, 행정직, 경영직, 사무직, 관리직, 별정직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "전남광주",
     "detailLocation": "전남광주",
-    "headcount": "1명",
-    "experienceLevel": "경력",
-    "educationRequired": "학력무관",
+    "headcount": "공고문 참조",
+    "experienceLevel": "신입/경력",
+    "educationRequired": "공고문 참조",
     "applicationStart": "2026-11-13",
     "applicationEnd": "2026-11-30",
     "schedules": [
@@ -34487,21 +34184,12 @@
         "maxChars": 800
       }
     ],
-    "summary": "모집직종(1개 분야): 전남직업능력개발원장\n표준직무(NCS): 경영·회계·사무, 사회복지·종교",
+    "summary": "한국장애인고용공단 한국장애인고용공단 전남직업능력개발원장 공개모집",
     "mainDuties": [
-      "전남직업능력개발원장",
-      "표준직무(NCS): 경영·회계·사무, 사회복지·종교",
-      "근무분야: 일반직, 행정직, 경영직, 사무직, 관리직, 별정직"
+      "세부 직무기술서 및 채용공고문 참조"
     ],
     "qualifications": [
-      "○ 「국가공무원법」 제33조 각 호의 어느 하나에 해당되지 아니한 분",
-      "○ 「인사규정」 제12조 각 호의 어느 하나에 해당되지 아니한 분",
-      "○ 최초 임기 2년이내 「인사규정」 제37조제1항제2호(정년)에 해당되지 아니한 분",
-      "○ 공단 직업능력개발원장 직무수행요건의 임용자격요건에 해당하는 분",
-      "※ 구체적인 자격요건 등은 직무수행요건 참조(학력기준, 경력기준 또는 실적요건 중 하나 이상 해당되어야 함)",
-      "○ 서류전형: 제출서류를 기준으로 심사",
-      "○ 면접시험: 서류심사 합격자에 한하여 실시",
-      "※ 면접일시 및 장소는 면접심사 대상자에게 개별통보"
+      "세부 지원자격은 채용공고문 및 직무기술서 참조"
     ],
     "preferredCerts": [
       "전기기사",
@@ -34513,7 +34201,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306826",
@@ -34588,7 +34276,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306925",
@@ -34667,7 +34355,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306930",
@@ -34741,7 +34429,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306932",
@@ -34817,7 +34505,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306935",
@@ -34893,7 +34581,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306938",
@@ -34967,7 +34655,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306939",
@@ -35043,7 +34731,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306942",
@@ -35122,7 +34810,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306963",
@@ -35201,7 +34889,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306888",
@@ -35274,7 +34962,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306819",
@@ -35358,7 +35046,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307352",
@@ -35426,7 +35114,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306596",
@@ -35495,7 +35183,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306455",
@@ -35507,14 +35195,16 @@
       "it_sw"
     ],
     "subDomainTags": [
+      "연구",
+      "연구직",
       "비정규직"
     ],
     "employmentType": "계약직/체험형",
     "location": "대전",
     "detailLocation": "대전",
-    "headcount": "공고문 참조",
-    "experienceLevel": "신입/경력",
-    "educationRequired": "공고문 참조",
+    "headcount": "1명",
+    "experienceLevel": "신입+경력",
+    "educationRequired": "박사",
     "applicationStart": "2026-11-02",
     "applicationEnd": "2026-12-09",
     "schedules": [
@@ -35541,12 +35231,24 @@
         "maxChars": 800
       }
     ],
-    "summary": "기초과학연구원 2026-3 Recruitment Announcement for a Senior Researcher Position at IBS the CTPU-CGA",
+    "summary": "모집직종(1개 분야): 1. Senior Researcher\n표준직무(NCS): 연구",
     "mainDuties": [
-      "세부 직무기술서 및 채용공고문 참조"
+      "1. Senior Researcher",
+      "표준직무(NCS): 연구",
+      "근무분야: 연구직"
     ],
     "qualifications": [
-      "세부 지원자격은 채용공고문 및 직무기술서 참조"
+      "ㅇ Candiates who meet the requiremens stated in the job opening",
+      "- For detailed information, please see the attached job opening",
+      "[Required qualifications]",
+      "ㅇ Must be in compliance with the requirements for appointments as specified in Article 33 of the State Public Officials Act and IBS statutes.",
+      "ㅇ If candidates are found to be former public officials dismissed for corruption as set forth in Article 82 of the Act on the Prevention of Corruption and the Establishment of the Anti-corruption and Civil Rights Commission, the job offer will be withdrawn.",
+      "ㅇ Must have no restrictions traveling overseas. Male applicants must have completed or be exempted from compulsory military service.",
+      "ㅇ Must meet the requirements by the end of the application deadline.",
+      "[Screening process]",
+      "ㅇ Step 1(Document screening)",
+      "ㅇ Step 2(Interview screening)",
+      "- For detailed information, please see the attached job opening"
     ],
     "preferredCerts": [
       "전기기사",
@@ -35558,7 +35260,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306431",
@@ -35629,7 +35331,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306563",
@@ -35704,7 +35406,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306436",
@@ -35777,7 +35479,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306470",
@@ -35854,7 +35556,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306495",
@@ -35929,7 +35631,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306496",
@@ -36004,7 +35706,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306498",
@@ -36077,7 +35779,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306499",
@@ -36150,7 +35852,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306500",
@@ -36223,7 +35925,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306501",
@@ -36296,7 +35998,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306502",
@@ -36369,7 +36071,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": true,
     "excludedReason": "'치과' 키워드 포함",
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306403",
@@ -36442,7 +36144,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306376",
@@ -36516,7 +36218,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306275",
@@ -36592,7 +36294,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-306012",
@@ -36667,7 +36369,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-307302",
@@ -36774,7 +36476,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-305879",
@@ -36848,7 +36550,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-305734",
@@ -36918,7 +36620,7 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   },
   {
     "id": "alio-live-305710",
@@ -37002,6 +36704,6 @@
     "sourcePlatform": "JOB-ALIO",
     "isMedicalExcluded": false,
     "excludedReason": null,
-    "updatedAt": "2026-11-28 19:37"
+    "updatedAt": "2026-11-29 05:56"
   }
 ]
